@@ -1,6 +1,6 @@
 cask "mailmcp" do
-  version "1.9.1"
-  sha256 "5ae280442d02db5a1d1c9e151adecda0eb970b9cc3595b0a5be7afde8d349049"
+  version "1.10.0"
+  sha256 "22377eb36b8ee4d6cfd238a063792585a4543113b795d2f38175b10a303f63a4"
 
   url "https://github.com/whitesticker/mailmcp/releases/download/v#{version}/MailMCP-#{version}.zip"
   name "MailMCP"
